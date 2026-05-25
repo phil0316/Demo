@@ -1,0 +1,3 @@
+/home/phil/demo/build/CMakeFiles/bar.dir
+/home/phil/demo/build/CMakeFiles/edit_cache.dir
+/home/phil/demo/build/CMakeFiles/rebuild_cache.dir
